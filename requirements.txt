@@ -1,0 +1,3 @@
+# Python Calculator CI/CD Demo
+# Author: Naman Shah (namanshah02)
+# No external dependencies required for this basic calculator
